@@ -1,0 +1,266 @@
+/* Normalizacion */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/*esto mantiene el ancho y alto de los elementos incluyendo el padding y border*/
+    font-family: 'Roboto', sans-serif;/*se establece la fuente Roboto como la fuente predeterminada para todo el documento*/
+    list-style: none;/*elimina los estilos predeterminados de las listas*/
+    text-decoration: none;/*elimina el subrayado de los enlaces*/
+    color: white;/*establece el color del texto a blanco por defecto*/
+}
+
+body {
+    background-color: #121214;/*establece el color de fondo del cuerpo a un tono oscuro, borrar cuando tengamos el fondo final*/
+}
+
+header {
+    position: fixed;/*fija el encabezado en la parte superior de la ventana del navegador*/
+    top: 0;/*coloca el encabezado en la parte superior*/
+    right: 0;/*coloca el encabezado en el borde derecho*/
+    top: 0;/*coloca el encabezado en la parte superior*/
+    z-index: 100;/*asegura que el encabezado esté por encima de otros elementos en la página*/
+    width: 100%;/*hace que el encabezado ocupe todo el ancho de la ventana*/
+    display: flex;/*Los elementos se pondran en linea*/
+    align-items: center;/*centra los elementos verticalmente*/
+    justify-content: space-between;/*distribuye los elementos con espacio entre ellos*/
+    padding: 20px 40px;/*agrega espacio interno alrededor del contenido del encabezado*/
+    background: transparent;/*establece el fondo del encabezado como transparente*/
+}
+
+.logo {
+    font-size: 30px;/*establece el tamaño de la fuente del logo*/
+    font-weight: 800;/*hace que el texto sea más grueso*/
+}
+
+.navlist {
+    display: flex;/*Los elementos se pondran en linea*/
+}
+
+.navlist a {
+    margin-left: 60px;/*agrega espacio a la izquierda de cada elemento de la lista de navegación*/
+    font-size: 15px;/*establece el tamaño de la fuente de los enlaces de navegación*/
+    font-weight: 600;/*hace que el texto de los enlaces de navegación sea más delgado*/
+    border-bottom: 2px solid transparent;/*agrega un borde inferior transparente a los enlaces de navegación*/
+    transition: all 0.5s ease;/*agrega una transición suave a todos los cambios*/
+}
+
+.navlist a:hover {
+    border-bottom: 2px solid #FFFFFF;/*cambia el borde inferior a blanco cuando se pasa el cursor sobre el enlace*/
+}
+
+#menu-icon {
+    display: none; /*oculta el icono del menú por defecto*/
+}
+
+#menu-icon {
+    font-size: 35px;/*establece el tamaño de la fuente del icono del menú*/
+    color: white;/*establece el color del icono del menú a blanco*/
+    z-index: 101;/*asegura que el icono del menú esté por encima de otros elementos en la página*/
+    cursor: pointer;/*cambia el cursor a un puntero cuando se pasa sobre el icono del menú*/
+}
+
+#menu-toggle {
+    display: none;/*oculta el botón de alternancia del menú por defecto*/
+}
+
+.menu-icon-action{
+    display: none; /*oculta el icono del menú por defecto*/
+}
+
+.hero {
+    height: 100%;/*establece la altura de la sección hero a la altura completa de la ventana del navegador*/
+    width: 100%;/*establece el ancho de la sección hero al ancho completo de la ventana del navegador*/
+    min-height: 100vh;/*asegura que la sección hero tenga al menos la altura completa de la ventana del navegador*/
+    background: linear-gradient(245.59deg, #000000 0%, #410919 25%, #580f0f 75%);
+    position: relative;/*establece la posición de la sección hero como relativa*/
+    display: grid;/*utiliza un diseño de cuadrícula para la sección hero*/
+    grid-template-columns: 1fr 1fr;/*divide la cuadrícula en dos columnas iguales*/
+    align-items: center;/*centra los elementos verticalmente dentro de la sección hero*/
+    gap: 2rem;/*agrega espacio entre los elementos de la cuadrícula*/
+}
+
+section{
+    padding: 0 8%;/*agrega espacio interno a los lados izquierdo y derecho de todas las secciones*/
+}
+
+.hero-text h5 {
+    font-size: 14px;/*establece el tamaño de la fuente del subtítulo en la sección hero*/
+    font-weight: 400;/*hace que el texto del subtítulo en la sección hero sea más delgado*/
+    margin-bottom: 25px;/*agrega espacio debajo del subtítulo en la sección hero*/
+}
+
+.hero-text h1 {
+    font-family: 'Roboto mono', monospace;/*establece la fuente Roboto para el título en la sección hero*/
+    font-size: 50px;/*establece el tamaño de la fuente del título en la sección hero*/
+    line-height: 1;
+    margin: 0 0 30px;/*agrega espacio debajo del título en la sección hero*/
+}
+
+.hero-text h4 {
+    font-size: 18px;/*establece el tamaño de la fuente del título en la sección hero*/
+    font-weight: 400;/*hace que el texto del título en la sección hero sea más grueso*/
+    margin-bottom: 10px;/*agrega espacio debajo del título en la sección hero*/
+}
+
+.hero-text p {
+    font-size: 80%;/*establece el tamaño de la fuente del párrafo en la sección hero*/
+    margin-bottom: 40px;/*agrega espacio debajo del párrafo en la sección hero*/
+    line-height: 1.9;/*establece la altura de línea del párrafo en la sección hero para mejorar la legibilidad*/
+}
+
+.hero-img img {
+    width: 400px;/*establece el ancho de la imagen en la sección hero*/
+    margin: 10% 0 0 10%;/*agrega espacio alrededor de la imagen en la sección hero*/
+    height: auto;/*mantiene la proporción de la imagen en la sección hero*/
+    transition: all 3s linear;/*agrega una transición suave a todos los cambios en la imagen de la sección hero*/
+}
+
+.hero-img img:hover {
+    width: 450px;/*aumenta el ancho de la imagen cuando se pasa el cursor sobre ella en la sección hero*/
+    opacity: 0.6;/*reduce la opacidad de la imagen cuando se pasa el cursor sobre ella en la sección hero*/
+}
+.hero-text a {
+    display: inline-block;/*hace que el enlace se comporte como un elemento en línea pero con propiedades de bloque*/
+    padding: 15px 30px;/*agrega espacio interno alrededor del texto del enlace*/
+    background-color: #410919;/*establece el color de fondo del enlace*/
+    border: 1px solid transparent;/*agrega un borde transparente al enlace*/
+    line-height: 1.4;/*establece la altura de línea del enlace para mejorar la legibilidad*/
+    font-size: 14px;/*establece el tamaño de la fuente del enlace*/
+    font-weight: 500;/*hace que el texto del enlace sea más delgado*/
+    border-radius: 30px;/*agrega bordes redondeados al enlace*/
+    text-transform: uppercase;/*convierte el texto del enlace a mayúsculas*/
+    transition: all .5s ease;/*agrega una transición suave a todos*/
+}
+
+.hero-text a:hover {
+    background-color: transparent;/*cambia el color de fondo del enlace a transparente cuando se pasa el cursor sobre él*/
+    border: 1px solid #ffffff;/*cambia el borde del enlace a un color específico cuando se pasa el cursor sobre él*/
+    transform: translateX(8px);
+}
+
+.hero-text a.videos{
+    background-color: transparent;/*establece el color de fondo del enlace a transparente*/
+    border: 1px solid #ffffff;/*agrega un borde blanco al enlace*/
+    margin-left: 20px;/*agrega espacio a la izquierda del enlace*/
+}
+
+.hero-text a.videos i{
+    margin-left: 5px;/*agrega espacio a la izquierda del icono dentro del enlace*/
+}
+
+.icons {
+    position: absolute;/*establece la posición del contenedor de iconos como absoluta*/
+   top: 50vh;/*coloca el contenedor de iconos en la mitad vertical de la ventana del navegador*/
+   padding: 0 3%;/*agrega espacio interno a los lados izquierdo y derecho del contenedor de iconos*/
+   transform: translateY(-50%);/*ajusta la posición del contenedor de iconos para centrarlo verticalmente*/
+}
+
+.icons i {
+    display: block;
+    margin: 26px 0;/*agrega espacio vertical entre los iconos dentro del contenedor de iconos*/
+    font-size: 24px;/*establece el tamaño de la fuente de los iconos dentro del contenedor de iconos*/
+    transition: all .5s ease;/*agrega una transición suave a todos los cambios*/
+}
+
+.icons i:hover {
+    color: #2e0511;/*cambia el color de los iconos dentro del contenedor de iconos a un color específico cuando se pasa el cursor sobre ellos*/
+    transform: translateY(-5px);/*mueve los iconos dentro del contenedor de iconos hacia la derecha cuando se pasa el cursor sobre ellos*/
+}
+
+.scroll-down {
+    position: absolute;/*establece la posición del contenedor de desplazamiento hacia abajo como absoluta*/
+    bottom: 6px;/*coloca el contenedor de desplazamiento hacia abajo a 20 píxeles desde la parte inferior de la ventana del navegador*/
+    right: 3%;/*coloca el contenedor de desplazamiento hacia abajo a 3% desde el borde derecho de la ventana del navegador*/
+}
+
+.scroll-down i {
+    display: block;
+    padding: 12px;/*agrega espacio interno alrededor del icono dentro del contenedor de desplazamiento hacia abajo*/
+    font-size: 24px;/*establece el tamaño de la fuente del icono dentro del contenedor de desplazamiento hacia abajo*/
+    background-color: #21383d;/*establece el color de fondo del icono dentro del contenedor de desplazamiento hacia abajo*/
+    border-radius: 30px;/*agrega bordes redondeados al icono dentro del contenedor de desplazamiento hacia abajo*/
+    transition: all .5s ease;/*agrega una transición suave a todos los cambios*/
+}
+
+.scroll-down i:hover {
+        transform: translateY(-5px);/*mueve el icono dentro del contenedor de desplazamiento hacia abajo hacia la derecha cuando se pasa el cursor sobre él*/
+}
+
+/* Aca vamos a hace mediaqueries para que el sitio sea responsive, es decir, que se adapte a diferentes tamaños de pantalla */
+@media (max-width: 992px) {
+    section {
+        padding: 0 3%;/*reduce el espacio interno a los lados izquierdo y derecho de todas las secciones en pantallas más pequeñas*/
+        transition: .2s;
+    }
+
+    .hero-text{
+        padding-top:0;/*elimina el espacio superior del texto en la sección hero en pantallas más pequeñas*/
+    }
+
+    .hero-img{
+       text-align: center;
+    }
+
+    .hero-img img {
+        width: 80px;/*reduce el ancho de la imagen en la sección hero en pantallas más pequeñas*/
+        margin: 10px 0 0 10px;/*reduce el espacio alrededor de la imagen en la sección hero en pantallas más pequeñas*/
+    }
+
+    .hero-text p {
+        font-size: 70%;/*reduce el tamaño de la fuente del párrafo en la sección hero en pantallas más pequeñas*/
+    }
+
+    .icons {
+        display: none;/*oculta el contenedor de iconos en pantallas más pequeñas*/
+    }
+
+    .scroll-down {
+        display: none;/*oculta el contenedor de desplazamiento hacia abajo en pantallas más pequeñas*/
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-icon-action {
+        display: block; /*muestra el icono del menú en pantallas más pequeñas*/
+    }
+    #menu-icon {
+        display: block; /*muestra el icono del menú en pantallas más pequeñas*/
+    }
+    .hero-text{
+        text-align: center;/*centra el texto en la sección hero en pantallas más pequeñas*/
+        padding-top: 100px;/*agrega espacio superior al texto en la sección hero en pantallas más pequeñas*/
+    }
+
+    .hero-img img{
+        margin: 0;
+    }
+
+    .hero {
+        height: 100%;
+        gap: 1rem;
+        grid-template-columns: 1fr;/*cambia la cuadrícula a una sola columna en pantallas más pequeñas*/
+    }
+
+    .navlist {
+       position: absolute;/*establece la posición de la lista de navegación como absoluta en pantallas más pequeñas*/
+       top: 100%;/*coloca la lista de navegación justo debajo del encabezado en pantallas más pequeñas*/    
+       right: -100%;/*coloca la lista de navegación fuera de la pantalla a la derecha en pantallas más pequeñas*/
+       width: 200px;/*establece el ancho de la lista de navegación en pantallas más pequeñas*/
+       height: 180px;
+       background-color: #2e0511;
+       display: flex;/*utiliza un diseño de flexbox para la lista de navegación en pantallas más pequeñas*/ 
+       flex-direction: column;/*organiza los elementos de la lista de navegación en una columna en pantallas más pequeñas*/
+         align-items: center;/*centra los elementos de la lista de navegación horizontalmente en pantallas más pequeñas*/   
+         padding: 30px 20px;/*agrega espacio interno alrededor del contenido de la lista de navegación en pantallas más pequeñas*/
+         transition: all .5s ease-out;/*agrega una transición suave a todos los cambios en la lista de navegación en pantallas más pequeñas*/
+    }
+
+    .navlist a{
+        display: center;
+        margin: 7px 0;/*agrega espacio vertical entre los elementos de la lista de navegación en pantallas más pequeñas*/
+    }
+
+    #menu-toggle:checked + label.menu-icon-action + ul{
+        right: 0;/*mueve la lista de navegación a la posición visible en pantallas más pequeñas cuando se marca el botón de alternancia del menú*/
+    }
+}
